@@ -5,7 +5,7 @@
 
   const selector = [
     '.home .project', '.home .section-heading', '.home .job',
-    '.home .approach', '.home .personal-journal',
+    '.home .approach',
     '.case-page .chapter-copy', '.case-page .mobile-gallery',
     '.case-page .chapter-media', '.case-page .agro-hero',
     '.case-page .agro-interface', '.case-page .agro-diagram',
